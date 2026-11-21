@@ -121,6 +121,25 @@
     text-align: right;
   }
 
+  /* Join Page: Form on Left, Membership Cards on Right */
+  .join-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  /* Thank You Page Summary Grid */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .summary-item.full-width {
+    grid-column: 1 / -1;
+  }
+
   /* Footer Layout */
   .footer-container {
     flex-direction: row;
@@ -160,5 +179,10 @@
 
   h1 {
     font-size: 2.5rem;
+  }
+
+  .join-layout {
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 3rem;
   }
 }
