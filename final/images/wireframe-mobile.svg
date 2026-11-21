@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1020" width="100%" height="auto" style="background:#ffffff; font-family:sans-serif;">
+  <style>
+    .frame { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+    .box { fill: #f4f4f4; stroke: #555555; stroke-width: 1.5; stroke-dasharray: 4,3; }
+    .solid-box { fill: #ffffff; stroke: #333333; stroke-width: 1.5; }
+    .text-title { font-weight: bold; font-size: 14px; fill: #111111; }
+    .text-sub { font-size: 11px; fill: #444444; }
+    .text-label { font-size: 10px; fill: #666666; font-style: italic; }
+    .btn { fill: #e5e5e5; stroke: #222222; stroke-width: 1.5; rx: 4; }
+    .cross-line { stroke: #cccccc; stroke-width: 1; }
+  </style>
+
+  <!-- Canvas Outer Phone Border -->
+  <rect x="10" y="10" width="380" height="1000" rx="16" class="frame" />
+  
+  <!-- Status Bar / Mobile Header -->
+  <rect x="10" y="10" width="380" height="24" rx="16" fill="#e0e0e0" />
+  <circle cx="30" cy="22" r="4" fill="#666666" />
+  <circle cx="45" cy="22" r="4" fill="#666666" />
+  <text x="340" y="26" font-size="9" fill="#555555">100%</text>
+
+  <!-- Mobile Site Header -->
+  <rect x="10" y="34" width="380" height="54" class="solid-box" />
+  <!-- Logo placeholder -->
+  <rect x="24" y="44" width="34" height="34" class="box" />
+  <line x1="24" y1="44" x2="58" y2="78" class="cross-line" />
+  <line x1="24" y1="78" x2="58" y2="44" class="cross-line" />
+  <text x="68" y="60" class="text-title">Naija Culinary Hub</text>
+  <text x="68" y="73" class="text-sub">Authentic Recipes &amp; Culture</text>
+  
+  <!-- Hamburger Menu Icon -->
+  <rect x="340" y="47" width="32" height="28" rx="4" class="solid-box" />
+  <line x1="346" y1="54" x2="366" y2="54" stroke="#222" stroke-width="2" />
+  <line x1="346" y1="61" x2="366" y2="61" stroke="#222" stroke-width="2" />
+  <line x1="346" y1="68" x2="366" y2="68" stroke="#222" stroke-width="2" />
+
+  <!-- Hero Section -->
+  <rect x="22" y="100" width="356" height="210" rx="6" class="solid-box" />
+  <!-- Hero Image Placeholder with X -->
+  <rect x="32" y="110" width="336" height="100" class="box" />
+  <line x1="32" y1="110" x2="368" y2="210" class="cross-line" />
+  <line x1="32" y1="210" x2="368" y2="110" class="cross-line" />
+  <text x="145" y="165" class="text-label">[ Hero Image Banner ]</text>
+  
+  <text x="32" y="235" class="text-title">Discover West African Flavors</text>
+  <text x="32" y="253" class="text-sub">Explore traditional recipes, local spice guides, and</text>
+  <text x="32" y="268" class="text-sub">proven cooking secrets from across Nigeria.</text>
+  
+  <!-- Hero CTA Button -->
+  <rect x="32" y="278" width="130" height="26" class="btn" />
+  <text x="44" y="295" font-size="11" font-weight="bold" fill="#111111">Explore Recipes &rarr;</text>
+
+  <!-- Search & Category Filters -->
+  <rect x="22" y="322" width="356" height="34" rx="4" class="solid-box" />
+  <text x="34" y="343" class="text-sub">&#128269; Search dishes, spices, or prep time...</text>
+  
+  <rect x="22" y="364" width="60" height="22" rx="11" class="btn" />
+  <text x="38" y="379" font-size="10" font-weight="bold">All</text>
+  
+  <rect x="88" y="364" width="70" height="22" rx="11" class="btn" />
+  <text x="100" y="379" font-size="10">Soups</text>
+  
+  <rect x="164" y="364" width="64" height="22" rx="11" class="btn" />
+  <text x="178" y="379" font-size="10">Rice</text>
+  
+  <rect x="234" y="364" width="76" height="22" rx="11" class="btn" />
+  <text x="244" y="379" font-size="10">Street Food</text>
+
+  <!-- Featured Recipe Cards Section -->
+  <text x="24" y="415" class="text-title">Featured Traditional Dishes</text>
+  
+  <!-- Recipe Card 1 -->
+  <rect x="22" y="426" width="356" height="110" rx="6" class="solid-box" />
+  <rect x="32" y="436" width="90" height="90" class="box" />
+  <line x1="32" y1="436" x2="122" y2="526" class="cross-line" />
+  <line x1="32" y1="526" x2="122" y2="436" class="cross-line" />
+  <text x="45" y="485" font-size="9" fill="#777">[Food Img]</text>
+  <text x="132" y="456" class="text-title">Party Jollof Rice</text>
+  <text x="132" y="474" class="text-sub">Classic smoky seasoned long-grain rice</text>
+  <text x="132" y="492" font-size="10" fill="#666">&#9201; 60 mins &bull; Moderate</text>
+  <rect x="132" y="502" width="100" height="22" class="btn" />
+  <text x="144" y="517" font-size="10" font-weight="bold">View Recipe</text>
+
+  <!-- Recipe Card 2 -->
+  <rect x="22" y="546" width="356" height="110" rx="6" class="solid-box" />
+  <rect x="32" y="556" width="90" height="90" class="box" />
+  <line x1="32" y1="556" x2="122" y2="646" class="cross-line" />
+  <line x1="32" y1="646" x2="122" y2="556" class="cross-line" />
+  <text x="45" y="605" font-size="9" fill="#777">[Food Img]</text>
+  <text x="132" y="576" class="text-title">Authentic Egusi Soup</text>
+  <text x="132" y="594" class="text-sub">Melon seed stew with spinach &amp; beef</text>
+  <text x="132" y="612" font-size="10" fill="#666">&#9201; 45 mins &bull; Moderate</text>
+  <rect x="132" y="622" width="100" height="22" class="btn" />
+  <text x="144" y="637" font-size="10" font-weight="bold">View Recipe</text>
+
+  <!-- Recipe Card 3 -->
+  <rect x="22" y="666" width="356" height="110" rx="6" class="solid-box" />
+  <rect x="32" y="676" width="90" height="90" class="box" />
+  <line x1="32" y1="676" x2="122" y2="766" class="cross-line" />
+  <line x1="32" y1="766" x2="122" y2="676" class="cross-line" />
+  <text x="45" y="725" font-size="9" fill="#777">[Food Img]</text>
+  <text x="132" y="696" class="text-title">Street-Style Suya Skewers</text>
+  <text x="132" y="714" class="text-sub">Spiced grilled beef with yaji pepper blend</text>
+  <text x="132" y="732" font-size="10" fill="#666">&#9201; 30 mins &bull; Easy</text>
+  <rect x="132" y="742" width="100" height="22" class="btn" />
+  <text x="144" y="757" font-size="10" font-weight="bold">View Recipe</text>
+
+  <!-- Interactive Modal Indicator -->
+  <rect x="22" y="786" width="356" height="60" rx="4" fill="#f8f8f8" stroke="#666666" stroke-dasharray="3,3" />
+  <text x="32" y="808" font-size="11" font-weight="bold" fill="#222">&#9874; Modal Dialog Trigger (&lt;dialog&gt;)</text>
+  <text x="32" y="826" font-size="10" fill="#555">Opens ingredient checklist, step directions, and nutrition info</text>
+
+  <!-- Community Callout Section -->
+  <rect x="22" y="856" width="356" height="64" rx="6" class="solid-box" />
+  <text x="32" y="878" class="text-title">Submit Your Family Recipe</text>
+  <text x="32" y="896" class="text-sub">Share your authentic creations with the hub community.</text>
+  <rect x="280" y="874" width="86" height="28" class="btn" />
+  <text x="290" y="892" font-size="10" font-weight="bold">Submit &rarr;</text>
+
+  <!-- Footer -->
+  <rect x="10" y="930" width="380" height="78" fill="#f0f0f0" stroke="#333333" stroke-width="1.5" />
+  <text x="24" y="954" class="text-title">Naija Culinary Hub</text>
+  <text x="24" y="972" font-size="10" fill="#555">&copy; 2026 &bull; Emmanuel Okorie &bull; WDD 231 Final Project</text>
+  <text x="24" y="990" font-size="9" fill="#777">Last Modified: [Dynamic Date Script]</text>
+  
+  <!-- Social Icons placeholders -->
+  <circle cx="320" cy="955" r="9" class="solid-box" />
+  <circle cx="344" cy="955" r="9" class="solid-box" />
+  <circle cx="368" cy="955" r="9" class="solid-box" />
+</svg>

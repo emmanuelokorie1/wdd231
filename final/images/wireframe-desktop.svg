@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850" width="100%" height="auto" style="background:#ffffff; font-family:sans-serif;">
+  <style>
+    .frame { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+    .box { fill: #f4f4f4; stroke: #555555; stroke-width: 1.5; stroke-dasharray: 4,3; }
+    .solid-box { fill: #ffffff; stroke: #333333; stroke-width: 1.5; }
+    .text-title { font-weight: bold; font-size: 16px; fill: #111111; }
+    .text-sub { font-size: 13px; fill: #444444; }
+    .text-label { font-size: 12px; fill: #666666; font-style: italic; }
+    .btn { fill: #e5e5e5; stroke: #222222; stroke-width: 1.5; rx: 4; }
+    .cross-line { stroke: #cccccc; stroke-width: 1; }
+    .nav-link { font-size: 13px; font-weight: 600; fill: #333333; }
+  </style>
+
+  <!-- Browser Window Outer Frame -->
+  <rect x="10" y="10" width="980" height="830" rx="10" class="frame" />
+  
+  <!-- Browser Chrome / Title Bar -->
+  <rect x="10" y="10" width="980" height="34" rx="10" fill="#e2e2e2" />
+  <circle cx="30" cy="27" r="5" fill="#ff5f56" stroke="#e0443e" />
+  <circle cx="48" cy="27" r="5" fill="#ffbd2e" stroke="#dea123" />
+  <circle cx="66" cy="27" r="5" fill="#27c93f" stroke="#1aab29" />
+  <rect x="220" y="17" width="540" height="20" rx="10" fill="#ffffff" stroke="#cccccc" />
+  <text x="380" y="31" font-size="11" fill="#666666">https://emmanuelokorie1.github.io/wdd231/final/</text>
+
+  <!-- Desktop Header & Navigation -->
+  <rect x="10" y="44" width="980" height="66" class="solid-box" />
+  <!-- Logo -->
+  <rect x="36" y="56" width="42" height="42" class="box" />
+  <line x1="36" y1="56" x2="78" y2="98" class="cross-line" />
+  <line x1="36" y1="98" x2="78" y2="56" class="cross-line" />
+  <text x="88" y="74" class="text-title">Naija Culinary Hub</text>
+  <text x="88" y="91" class="text-sub">Authentic West African Cuisine</text>
+
+  <!-- Desktop Navigation Links -->
+  <text x="490" y="82" class="nav-link" font-weight="bold">[ Home ]</text>
+  <text x="560" y="82" class="nav-link">Recipes Directory</text>
+  <text x="700" y="82" class="nav-link">Market Sourcing Guide</text>
+  <text x="880" y="82" class="nav-link">Submit Recipe</text>
+
+  <!-- Desktop Hero Section (Split 2-Column Banner) -->
+  <rect x="36" y="126" width="928" height="210" rx="8" class="solid-box" />
+  <!-- Left Hero Text & CTA -->
+  <text x="64" y="175" font-size="24" font-weight="bold" fill="#111">Celebrate Nigerian Culinary Heritage</text>
+  <text x="64" y="205" class="text-sub">Explore authentic recipes from across all geopolitical zones,</text>
+  <text x="64" y="225" class="text-sub">master complex spice blends, and learn traditional cooking techniques.</text>
+  
+  <rect x="64" y="245" width="160" height="38" class="btn" />
+  <text x="82" y="269" font-size="13" font-weight="bold">Explore Recipes &rarr;</text>
+  
+  <rect x="238" y="245" width="180" height="38" class="btn" fill="#ffffff" />
+  <text x="256" y="269" font-size="13" font-weight="bold">&#9733; Saved Favorites (0)</text>
+
+  <!-- Right Hero Image Placeholder with X -->
+  <rect x="520" y="142" width="424" height="178" rx="6" class="box" />
+  <line x1="520" y1="142" x2="944" y2="320" class="cross-line" />
+  <line x1="520" y1="320" x2="944" y2="142" class="cross-line" />
+  <text x="640" y="235" class="text-label">[ Hero Culinary Collage Image ]</text>
+
+  <!-- Search & Category Filter Bar -->
+  <rect x="36" y="350" width="460" height="36" rx="4" class="solid-box" />
+  <text x="50" y="373" class="text-sub">&#128269; Search by dish name, ingredient, regional origin, or cook time...</text>
+  
+  <rect x="510" y="350" width="70" height="36" rx="6" class="btn" />
+  <text x="532" y="373" font-size="12" font-weight="bold">All</text>
+  
+  <rect x="590" y="350" width="100" height="36" rx="6" class="btn" />
+  <text x="608" y="373" font-size="12">Soups &amp; Stews</text>
+  
+  <rect x="700" y="350" width="100" height="36" rx="6" class="btn" />
+  <text x="716" y="373" font-size="12">Rice Classics</text>
+  
+  <rect x="810" y="350" width="100" height="36" rx="6" class="btn" />
+  <text x="828" y="373" font-size="12">Street Food</text>
+
+  <!-- Section Header -->
+  <text x="36" y="415" class="text-title">Curated Traditional Recipes (Dynamic JSON Feed)</text>
+
+  <!-- Desktop 3-Card Grid -->
+  <!-- Card 1 -->
+  <rect x="36" y="428" width="296" height="230" rx="8" class="solid-box" />
+  <rect x="48" y="440" width="272" height="110" rx="4" class="box" />
+  <line x1="48" y1="440" x2="320" y2="550" class="cross-line" />
+  <line x1="48" y1="550" x2="320" y2="440" class="cross-line" />
+  <text x="130" y="498" class="text-label">[ Recipe Photo ]</text>
+  <text x="48" y="572" class="text-title">Party Jollof Rice</text>
+  <text x="48" y="590" class="text-sub">Smoky firewood finish &bull; Long-grain</text>
+  <text x="48" y="610" font-size="11" fill="#666">&#9201; 60 mins &bull; 6 Servings &bull; Intermediate</text>
+  <rect x="48" y="622" width="140" height="26" class="btn" />
+  <text x="64" y="639" font-size="11" font-weight="bold">View Recipe Modal</text>
+
+  <!-- Card 2 -->
+  <rect x="352" y="428" width="296" height="230" rx="8" class="solid-box" />
+  <rect x="364" y="440" width="272" height="110" rx="4" class="box" />
+  <line x1="364" y1="440" x2="636" y2="550" class="cross-line" />
+  <line x1="364" y1="550" x2="636" y2="440" class="cross-line" />
+  <text x="446" y="498" class="text-label">[ Recipe Photo ]</text>
+  <text x="364" y="572" class="text-title">Authentic Egusi Soup</text>
+  <text x="364" y="590" class="text-sub">Ground melon seeds &bull; Ugu &amp; Stockfish</text>
+  <text x="364" y="610" font-size="11" fill="#666">&#9201; 45 mins &bull; 8 Servings &bull; Traditional</text>
+  <rect x="364" y="622" width="140" height="26" class="btn" />
+  <text x="380" y="639" font-size="11" font-weight="bold">View Recipe Modal</text>
+
+  <!-- Card 3 -->
+  <rect x="668" y="428" width="296" height="230" rx="8" class="solid-box" />
+  <rect x="680" y="440" width="272" height="110" rx="4" class="box" />
+  <line x1="680" y1="440" x2="952" y2="550" class="cross-line" />
+  <line x1="680" y1="550" x2="952" y2="440" class="cross-line" />
+  <text x="762" y="498" class="text-label">[ Recipe Photo ]</text>
+  <text x="680" y="572" class="text-title">Street-Style Beef Suya</text>
+  <text x="680" y="590" class="text-sub">Thin sirloin &bull; Yaji ginger peanut rub</text>
+  <text x="680" y="610" font-size="11" fill="#666">&#9201; 30 mins &bull; 4 Servings &bull; Easy</text>
+  <rect x="680" y="622" width="140" height="26" class="btn" />
+  <text x="696" y="639" font-size="11" font-weight="bold">View Recipe Modal</text>
+
+  <!-- Modal Dialog Architectural Notation -->
+  <rect x="36" y="670" width="928" height="38" rx="4" fill="#fafafa" stroke="#888888" stroke-dasharray="3,3" />
+  <text x="50" y="694" font-size="12" fill="#222">&#9874; Interactive HTML5 &lt;dialog&gt; Overlay Trigger: Displays full ingredients, step-by-step checklist, &amp; localStorage bookmarking.</text>
+
+  <!-- Desktop Footer -->
+  <rect x="10" y="722" width="980" height="116" fill="#f4f4f4" stroke="#333333" stroke-width="1.5" />
+  <!-- Footer Column 1: Brand & Desc -->
+  <text x="36" y="750" class="text-title">Naija Culinary Hub</text>
+  <text x="36" y="770" class="text-sub">Preserving &amp; celebrating authentic West African culinary arts.</text>
+  <text x="36" y="790" font-size="11" fill="#666">&copy; 2026 &bull; Emmanuel Okorie &bull; WDD 231 Web Frontend Development I</text>
+  <text x="36" y="810" font-size="11" fill="#666">Last Modified: [Dynamic Date Script]</text>
+
+  <!-- Footer Column 2: Navigation -->
+  <text x="520" y="750" font-size="13" font-weight="bold">Site Map</text>
+  <text x="520" y="770" font-size="11" fill="#444">Home &bull; Recipes Directory</text>
+  <text x="520" y="788" font-size="11" fill="#444">Market Guide &bull; Community Submission</text>
+  <text x="520" y="806" font-size="11" fill="#444">Site Plan &amp; Project Blueprint</text>
+
+  <!-- Footer Column 3: Social & Compliance -->
+  <text x="800" y="750" font-size="13" font-weight="bold">Connect &amp; Social</text>
+  <circle cx="810" cy="775" r="10" class="solid-box" />
+  <circle cx="840" cy="775" r="10" class="solid-box" />
+  <circle cx="870" cy="775" r="10" class="solid-box" />
+  <text x="800" y="806" font-size="10" fill="#666">W3C Valid &bull; WCAG AA Compliant</text>
+</svg>
