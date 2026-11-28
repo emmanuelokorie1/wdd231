@@ -1,0 +1,112 @@
+/* Naija Culinary Hub — Main Stylesheet (Mobile First) */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: #1f2937;
+  background: #fbfbfa;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: #1b4332; }
+a:hover, a:focus-visible { color: #c2410c; }
+h1, h2, h3 { font-family: 'Lora', Georgia, serif; color: #1b4332; }
+h1 { font-size: 1.85rem; }
+
+.section-label { display: block; font-weight: 700; color: #c2410c; }
+.btn { display: inline-block; padding: 0.6rem 1.2rem; border: 2px solid #1b4332; border-radius: 4px; font-weight: 700; cursor: pointer; text-decoration: none; }
+.btn-primary, .chip.active { background: #1b4332; color: #fff; }
+.btn-secondary, nav a.active { background: #c2410c; border-color: #c2410c; color: #fff; }
+.btn-outline { background: transparent; color: #1b4332; }
+.btn:hover { opacity: 0.9; text-decoration: none; }
+
+/* Header & Footer */
+header, footer { background: #1b4332; color: #d1fae5; }
+header { border-bottom: 3px solid #c2410c; position: sticky; top: 0; z-index: 100; }
+footer { border-top: 3px solid #c2410c; }
+
+.header-inner, .search-inner, .filter-bar, .results-info, .page-section, .footer-inner { max-width: 1200px; margin: 0 auto; padding: 1rem; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.brand, .hero-actions, .recipe-meta, .market-tags, .filter-chips, .search-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.brand, nav a, .footer-links-col a, .footer-video-link { text-decoration: none; }
+.brand-name, .footer-heading { font: 700 1.1rem 'Lora', Georgia, serif; color: #fff; }
+.brand-tagline { font-size: 0.75rem; color: #86efac; }
+.menu-btn, .modal-close { background: transparent; color: #fff; border: 2px solid #86efac; border-radius: 4px; padding: 0.25rem 0.6rem; cursor: pointer; }
+
+nav { display: none; width: 100%; }
+nav.open { display: block; padding-top: 0.75rem; }
+nav ul, .footer-links-col ul { list-style: none; }
+nav a { display: block; padding: 0.55rem 0.9rem; color: #f3f4f6; font-weight: 600; border-radius: 4px; }
+nav a:hover { background: rgba(255, 255, 255, 0.15); color: #86efac; }
+
+/* Hero */
+.hero { position: relative; background: #1b4332; }
+.hero-img { width: 100%; max-height: 440px; object-fit: cover; }
+.hero-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(27, 67, 50, 0.92), rgba(27, 67, 50, 0.45)); display: flex; align-items: center; }
+.hero-content { padding: 1.5rem; color: #fff; }
+.hero-content h1, .modal-header h2 { color: #fff; }
+.hero-content p { color: #d1fae5; margin: 0.6rem 0 1.25rem; }
+
+/* Search, Filter & Cards */
+.search-section { background: #fff; border-bottom: 1px solid #e5e7eb; }
+.search-wrap { flex: 1; }
+.results-info, .section-header p, .recipe-meta, .recipe-desc, .market-card p, .empty-state { color: #4b5563; font-size: 0.9rem; }
+.chip { padding: 0.4rem 0.9rem; border: 2px solid #d1d5db; border-radius: 9999px; cursor: pointer; background: #fff; }
+
+.page-section { padding: 2rem 1rem; }
+.section-header, .modal-img, .modal-meta-row, .stats-row, .confirmation-header { margin-bottom: 1.25rem; }
+.recipe-grid, .market-grid, .form-grid, .footer-inner { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+.recipe-card, .stat-card, .market-card, .form-section, .confirmation-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; }
+.recipe-card { overflow: hidden; display: flex; flex-direction: column; }
+.recipe-card-img { position: relative; }
+.recipe-card-img img, .modal-img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.recipe-category-badge, .tag { font-size: 0.75rem; padding: 0.2rem 0.55rem; border-radius: 9999px; }
+.recipe-category-badge { position: absolute; top: 0.6rem; right: 0.6rem; background: #c2410c; color: #fff; }
+.fav-btn { position: absolute; top: 0.6rem; left: 0.6rem; background: #fff; border: none; border-radius: 50%; padding: 0.3rem 0.55rem; cursor: pointer; }
+.fav-btn.saved { color: #dc2626; }
+.recipe-card-body { padding: 1.1rem; display: flex; flex-direction: column; flex: 1; gap: 0.45rem; }
+.recipe-card-footer { margin-top: auto; }
+
+/* Stats */
+.stats-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.stat-card { padding: 1rem; text-align: center; }
+.stat-number { font: 700 1.8rem 'Lora', Georgia, serif; color: #c2410c; display: block; }
+.stat-label { color: #4b5563; }
+
+/* Modal */
+dialog { border: none; border-radius: 12px; width: min(92vw, 640px); max-height: 85vh; margin: auto; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+.modal-header { background: #1b4332; padding: 1rem 1.4rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; }
+.modal-body, .form-section, .confirmation-card { padding: 1.4rem; }
+.modal-meta-row { display: flex; flex-wrap: wrap; gap: 1rem; background: #f9fafb; border: 1px solid #e5e7eb; padding: 0.75rem; text-align: center; }
+.modal-meta-item { flex: 1; }
+.modal-meta-label { display: block; color: #4b5563; }
+.modal-meta-value { font-weight: 700; color: #1b4332; }
+.modal-section-title { color: #c2410c; margin: 1rem 0 0.5rem; border-bottom: 2px solid #e5e7eb; }
+.ingredients-list { padding-left: 1.2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+.steps-list { list-style: none; display: grid; gap: 0.65rem; }
+.steps-list li { display: flex; gap: 0.65rem; }
+.step-number { font-weight: 700; color: #1b4332; }
+
+/* Forms, Market & Confirmation */
+label { display: block; font-weight: 700; margin-bottom: 0.3rem; }
+label .required { color: #c2410c; }
+input, select, textarea { width: 100%; padding: 0.6rem; border: 2px solid #d1d5db; border-radius: 4px; font: inherit; background: #fbfbfa; }
+textarea { min-height: 110px; }
+
+.market-card { border-left: 4px solid #c2410c; padding: 1.25rem; }
+.tag { background: #f0fdf4; color: #1b4332; border: 1px solid #bbf7d0; }
+.confirmation-header, .empty-state { text-align: center; padding: 1rem; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { text-align: left; padding: 0.6rem; border-bottom: 1px solid #e5e7eb; }
+.data-table th { background: #f9fafb; }
+
+/* Footer & Toast */
+.footer-brand-desc, .footer-links-col a { font-size: 0.88rem; color: #a7f3d0; }
+.footer-links-col a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.15); font-size: 0.82rem; color: #86efac; }
+.footer-video-link { display: inline-block; color: #fde68a; border: 1px solid #fde68a; padding: 0.4rem 0.8rem; border-radius: 4px; margin-top: 0.75rem; }
+#toast { position: fixed; bottom: 1rem; right: 1rem; background: #1b4332; color: #fff; padding: 0.65rem 1rem; display: none; }
+#toast.show { display: block; }

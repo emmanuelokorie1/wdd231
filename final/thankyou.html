@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Submitted &mdash; Naija Culinary Hub</title>
+  <meta name="description" content="Thank you for submitting your recipe to Naija Culinary Hub. Your contribution helps preserve West African culinary heritage.">
+  <meta name="author" content="Emmanuel Okorie">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script type="module" src="scripts/thankyou.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Naija Culinary Hub Home">
+        <span class="brand-icon" aria-hidden="true">🍲</span>
+        <div>
+          <div class="brand-name">Naija Culinary Hub</div>
+          <div class="brand-tagline">Authentic West African Cuisine</div>
+        </div>
+      </a>
+      <button id="menu-button" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav id="nav-menu" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-section" style="max-width:720px;">
+      <div class="confirmation-card">
+        <div class="confirmation-header">
+          <div class="confirmation-icon">🎉</div>
+          <h1>Recipe Submitted!</h1>
+          <p style="color:var(--text-muted);margin-top:0.5rem;">
+            Thank you for contributing to Naija Culinary Hub! Your recipe submission has been received and is under review. We appreciate your effort to preserve West African culinary heritage.
+          </p>
+        </div>
+
+        <h2 style="font-size:1.1rem;margin-bottom:1rem;">Your Submission Summary</h2>
+        <div id="submission-data">
+          <!-- Dynamically populated by thankyou.js via URLSearchParams -->
+        </div>
+
+        <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="community.html" class="btn btn-outline">Submit Another Recipe</a>
+          <a href="recipes.html" class="btn btn-primary">Browse Recipes &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand-section">
+        <a href="index.html" class="brand">
+          <span class="brand-icon">🍲</span>
+          <div>
+            <div class="brand-name">Naija Culinary Hub</div>
+            <div class="brand-tagline">Authentic West African Cuisine</div>
+          </div>
+        </a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="footer-video-link">
+          ▶ Watch the Demo Video
+        </a>
+      </div>
+      <div class="footer-links-col">
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html">Recipe Directory</a></li>
+          <li><a href="community.html">Community &amp; Submit</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-inner footer-bottom">
+      <p>&copy; <span id="currentyear"></span> Naija Culinary Hub &bull; Emmanuel Okorie &bull; WDD 231</p>
+      <p id="lastModified"></p>
+    </div>
+  </footer>
+</body>
+</html>

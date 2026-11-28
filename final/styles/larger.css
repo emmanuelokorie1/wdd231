@@ -1,0 +1,22 @@
+/* Naija Culinary Hub — Responsive Styles (Tablet & Desktop) */
+
+@media screen and (min-width: 641px) {
+  h1 { font-size: 2.3rem; }
+  .menu-btn { display: none; }
+  nav { display: block; width: auto; }
+  nav ul { flex-direction: row; gap: 0.35rem; }
+
+  .recipe-grid, .market-grid, .form-grid.two-col {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .stats-row { grid-template-columns: repeat(4, 1fr); }
+  .footer-inner { grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+  .footer-bottom { display: flex; justify-content: space-between; }
+}
+
+@media screen and (min-width: 1025px) {
+  .recipe-grid, .market-grid { grid-template-columns: repeat(3, 1fr); }
+}
