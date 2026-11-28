@@ -4,7 +4,7 @@
   h1 { font-size: 2.3rem; }
   .menu-btn { display: none; }
   nav { display: block; width: auto; }
-  nav ul { flex-direction: row; gap: 0.35rem; }
+  nav ul { display: flex; flex-direction: row; gap: 0.35rem; }
 
   .recipe-grid, .market-grid, .form-grid.two-col {
     display: grid;
