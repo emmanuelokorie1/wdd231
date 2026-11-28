@@ -1,0 +1,253 @@
+/* ==========================================================================
+   Chamber Discover Page — Responsive CSS with grid-template-areas
+   Three breakpoints: small (< 641px), medium (641-1024px), large (> 1024px)
+   ========================================================================== */
+
+/* ------------------------------------------------------------------
+   Visit Message Banner
+   ------------------------------------------------------------------ */
+#visit-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 5px solid var(--accent-color);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.25rem;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+#visit-banner::before {
+  content: "👋";
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+#visit-message[hidden] {
+  display: none;
+}
+
+/* ------------------------------------------------------------------
+   Discover Page Header
+   ------------------------------------------------------------------ */
+.discover-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.discover-header h1 {
+  font-size: 1.9rem;
+  color: var(--primary-color);
+  margin: 0 0 0.5rem;
+}
+
+.discover-header p {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------
+   Discover Grid — SMALL screen (single column, stacked)
+   grid-template-areas: card1 through card8 stacked vertically
+   ------------------------------------------------------------------ */
+#discover-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "card1"
+    "card2"
+    "card3"
+    "card4"
+    "card5"
+    "card6"
+    "card7"
+    "card8";
+}
+
+/* ------------------------------------------------------------------
+   Place Cards — shared base styles
+   ------------------------------------------------------------------ */
+.place-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.place-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.place-card h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 0;
+  padding: 1rem 1.15rem 0.5rem;
+  line-height: 1.3;
+}
+
+.place-card figure {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--border-light);
+  /* NO hover effect on mobile — applied only on larger via media query */
+}
+
+.place-card figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 320 / 200;
+  object-fit: cover;
+  transition: none; /* disabled on mobile */
+}
+
+.place-card address {
+  font-style: normal;
+  font-size: 0.82rem;
+  color: var(--accent-color);
+  font-weight: 600;
+  padding: 0.5rem 1.15rem 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.3rem;
+}
+
+.place-card address::before {
+  content: "📍";
+  font-size: 0.9rem;
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.place-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  padding: 0.5rem 1.15rem 0;
+  margin: 0;
+  /* Clamp description on mobile */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.place-card.expanded p {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+
+.learn-more-btn {
+  margin: 1rem 1.15rem;
+  align-self: flex-start;
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 1.15rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.learn-more-btn:hover,
+.learn-more-btn:focus-visible {
+  background-color: var(--accent-hover);
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------
+   MEDIUM screen (641px – 1024px): 2-column asymmetric named grid areas
+   card1 and card2 span full width; then 2-across; card7 wide; card8 alone
+   ------------------------------------------------------------------ */
+@media screen and (min-width: 641px) {
+  #discover-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "card1 card1"
+      "card2 card3"
+      "card4 card5"
+      "card6 card6"
+      "card7 card8";
+    gap: 1.5rem;
+  }
+
+  /* Image hover effect — medium and above ONLY */
+  .place-card figure img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+  }
+
+  .place-card figure:hover img {
+    transform: scale(1.06);
+    filter: brightness(1.1) saturate(1.15);
+  }
+
+  /* Show full description text on larger views */
+  .place-card p {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
+
+  .place-card h2 {
+    font-size: 1.15rem;
+  }
+}
+
+/* ------------------------------------------------------------------
+   LARGE screen (1025px+): 3-column asymmetric named grid areas
+   Completely different layout pattern from small and medium
+   ------------------------------------------------------------------ */
+@media screen and (min-width: 1025px) {
+  #discover-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+      "card1 card1 card2"
+      "card3 card4 card2"
+      "card5 card6 card7"
+      "card8 card8 card7";
+    gap: 1.75rem;
+  }
+
+  /* Richer hover effect on desktop */
+  .place-card figure:hover img {
+    transform: scale(1.08);
+    filter: brightness(1.12) saturate(1.2) drop-shadow(0 4px 12px rgba(0,0,0,0.18));
+  }
+
+  .place-card h2 {
+    font-size: 1.2rem;
+  }
+
+  .place-card p {
+    font-size: 0.9rem;
+  }
+
+  /* Cards that span large areas get more generous padding */
+  #discover-grid .place-card[style*="card1"],
+  #discover-grid .place-card[style*="card2"],
+  #discover-grid .place-card[style*="card7"],
+  #discover-grid .place-card[style*="card8"] {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
