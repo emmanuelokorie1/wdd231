@@ -43,13 +43,11 @@ function renderMarketGuide() {
   const grid = document.getElementById('market-grid');
   if (!grid) return;
   grid.innerHTML = marketItems.map(item => `
-    <div class="market-card">
-      <h3>🌿 ${item.name}</h3>
+    <article class="market-card">
+      <h3>${item.name}</h3>
       <p>${item.desc}</p>
-      <div class="market-tags">
-        ${item.tags.map(t => `<span class="tag">${t}</span>`).join('')}
-      </div>
-    </div>
+      <p class="market-uses"><strong>Best for:</strong> ${item.tags.join(', ')}</p>
+    </article>
   `).join('');
 }
 
