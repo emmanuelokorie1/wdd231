@@ -1,16 +1,12 @@
-/* ==========================================================================
-   Lagos Chamber of Commerce - Tablet & Desktop Styles (larger.css)
-   ========================================================================== */
-
 @media screen and (min-width: 640px) {
-  /* Grid Layout: 2 Columns on small tablets */
+
   #directory-container.grid-view {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media screen and (min-width: 768px) {
-  /* Header & Navigation */
+
   .header-container {
     padding: 1rem 1.5rem;
     flex-wrap: nowrap;
@@ -40,7 +36,6 @@
     font-size: 0.95rem;
   }
 
-  /* Main layout */
   main {
     padding: 2.5rem 1.5rem 3.5rem;
   }
@@ -53,7 +48,6 @@
     font-size: 1.05rem;
   }
 
-  /* Home Hero CTA overlay on larger screens */
   .hero-cta {
     bottom: 2rem;
     left: 2rem;
@@ -70,7 +64,6 @@
     font-size: 0.98rem;
   }
 
-  /* Home Multi-column Grid (Events & Weather side-by-side) */
   .home-columns {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
@@ -78,13 +71,11 @@
     align-items: start;
   }
 
-  /* Spotlights 2 Columns on Tablet */
   .spotlight-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
   }
 
-  /* List View: Horizontal layout on tablets and desktop */
   .list-view .card-content {
     display: grid;
     grid-template-columns: 1.8fr 1.3fr 1.8fr 1.2fr 1.1fr;
@@ -121,7 +112,6 @@
     text-align: right;
   }
 
-  /* Join Page: Form on Left, Membership Cards on Right */
   .join-layout {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
@@ -129,7 +119,6 @@
     align-items: start;
   }
 
-  /* Thank You Page Summary Grid */
   .summary-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -140,7 +129,6 @@
     grid-column: 1 / -1;
   }
 
-  /* Footer Layout */
   .footer-container {
     flex-direction: row;
     justify-content: space-between;
@@ -156,13 +144,12 @@
 }
 
 @media screen and (min-width: 1024px) {
-  /* Grid Layout: 3 Columns on desktop */
+
   #directory-container.grid-view {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.75rem;
   }
 
-  /* Spotlights: 3 Columns on desktop */
   .spotlight-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.75rem;

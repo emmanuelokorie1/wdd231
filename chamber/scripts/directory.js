@@ -1,10 +1,7 @@
-// Directory JavaScript: Fetch members and toggle Grid / List view
-
 const directoryContainer = document.querySelector('#directory-container');
 const gridBtn = document.querySelector('#grid-btn');
 const listBtn = document.querySelector('#list-btn');
 
-// Async function to fetch members data
 async function getMembers() {
   try {
     const response = await fetch('data/members.json');
@@ -21,7 +18,6 @@ async function getMembers() {
   }
 }
 
-// Function to render members into the container
 function displayMembers(members) {
   if (!directoryContainer) return;
   directoryContainer.innerHTML = '';
@@ -30,7 +26,6 @@ function displayMembers(members) {
     const card = document.createElement('article');
     card.classList.add('member-card');
 
-    // Membership level text and class
     let levelText = 'Member';
     let levelClass = 'level-member';
     if (member.membership === 3) {
@@ -62,7 +57,6 @@ function displayMembers(members) {
   });
 }
 
-// Toggle layout view listeners
 if (gridBtn && listBtn && directoryContainer) {
   gridBtn.addEventListener('click', () => {
     directoryContainer.classList.remove('list-view');
@@ -83,6 +77,5 @@ if (gridBtn && listBtn && directoryContainer) {
   });
 }
 
-// Initial fetch call
 getMembers();
 

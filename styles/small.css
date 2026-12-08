@@ -1,7 +1,3 @@
-/* ==========================================================================
-   Small Screen Styles (Base Styles for Mobile 320px and up)
-   ========================================================================== */
-
 :root {
   --primary-color: #1e293b;
   --primary-dark: #0f172a;
@@ -25,7 +21,6 @@
   --transition: all 0.25s ease-in-out;
 }
 
-/* Reset & Box Sizing */
 *,
 *::before,
 *::after {
@@ -45,7 +40,6 @@ body {
   flex-direction: column;
 }
 
-/* Header */
 header {
   background-color: var(--primary-color);
   color: var(--text-light);
@@ -80,7 +74,6 @@ header {
   color: var(--text-light);
 }
 
-/* Hamburger Button */
 .menu-btn {
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.4);
@@ -100,7 +93,6 @@ header {
   outline: none;
 }
 
-/* Navigation Menu */
 nav {
   display: none;
   background-color: var(--primary-dark);
@@ -141,14 +133,12 @@ nav a:focus-visible {
   outline: none;
 }
 
-/* Wayfinding active indicator */
 nav a.active {
   background-color: rgba(2, 132, 199, 0.25);
   color: var(--accent-light);
   border-left: 4px solid var(--accent-light);
 }
 
-/* Main Content */
 main {
   flex: 1;
   width: 100%;
@@ -166,14 +156,12 @@ h1 {
   padding-bottom: 0.5rem;
 }
 
-/* Content Layout (Mobile Stack) */
 .content-grid {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
 }
 
-/* Section Cards */
 section.card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
@@ -196,7 +184,6 @@ section.card h2 {
   padding: 1.25rem;
 }
 
-/* About Me Section */
 .about-me p {
   color: var(--text-muted);
   margin-bottom: 1rem;
@@ -207,7 +194,6 @@ section.card h2 {
   margin-bottom: 0;
 }
 
-/* Student Photo Section */
 .student-photo .card-body {
   display: flex;
   justify-content: center;
@@ -226,7 +212,6 @@ section.card h2 {
   aspect-ratio: 1 / 1;
 }
 
-/* Courses Section */
 .filter-controls {
   display: flex;
   justify-content: center;
@@ -321,7 +306,6 @@ section.card h2 {
   border: 1px dashed var(--border-color);
 }
 
-/* Footer */
 footer {
   background-color: var(--primary-color);
   color: #e2e8f0;

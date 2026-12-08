@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Recipe Directory &mdash; Naija Culinary Hub</title>
-  <meta name="description" content="Browse all 20 authentic Nigerian and West African recipes on Naija Culinary Hub. Filter by category, search by name, and save your favourites.">
+  <title>Recipe Directory | Naija Culinary Hub</title>
+  <meta name="description" content="Browse all 10 traditional Nigerian and West African recipes on Naija Culinary Hub. Filter by category, search by name, and save your favorites.">
   <meta name="author" content="Emmanuel Okorie">
   <link rel="icon" href="images/favicon.png" type="image/png">
 
-  <meta property="og:title" content="Recipe Directory &mdash; Naija Culinary Hub">
-  <meta property="og:description" content="Browse 20+ authentic Nigerian recipes — Jollof Rice, Egusi, Suya, Puff Puff, and more.">
+  <meta property="og:title" content="Recipe Directory | Naija Culinary Hub">
+  <meta property="og:description" content="Browse 10 Nigerian recipes including Jollof Rice, Egusi Soup, Suya, Puff-Puff, and more.">
   <meta property="og:image" content="https://emmanuelokorie1.github.io/wdd231/final/images/og-image.webp">
   <meta property="og:url" content="https://emmanuelokorie1.github.io/wdd231/final/recipes.html">
 
@@ -24,13 +24,7 @@
 <body>
   <header>
     <div class="header-inner">
-      <a href="index.html" class="brand" aria-label="Naija Culinary Hub Home">
-        <span class="brand-icon" aria-hidden="true">🍲</span>
-        <div>
-          <div class="brand-name">Naija Culinary Hub</div>
-          <div class="brand-tagline">Authentic West African Cuisine</div>
-        </div>
-      </a>
+      <a href="index.html" class="brand">Naija Culinary Hub</a>
       <button id="menu-button" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
       <nav id="nav-menu" aria-label="Main Navigation">
         <ul>
@@ -43,18 +37,13 @@
   </header>
 
   <main>
-    <!-- Page Header -->
-    <div style="background:#1b4332;color:#ffffff;padding:2.5rem 1rem 1.5rem;">
-      <div style="max-width:1200px;margin:0 auto;">
-        <span class="section-label" style="color:#86efac;">Complete Collection</span>
-        <h1 style="color:#ffffff;margin-bottom:0.5rem;">Recipe Directory</h1>
-        <p style="color:#d1fae5;max-width:620px;font-size:0.98rem;">
-          Browse all 20 authentic Nigerian and West African recipes. Filter by category, search by name or region, and save your favourites.
-        </p>
+    <section class="page-banner">
+      <div class="banner-inner">
+        <h1>Recipe Directory</h1>
+        <p>Browse all 10 Nigerian and West African recipes. Filter by category, search by name or region, and save your favorites.</p>
       </div>
-    </div>
+    </section>
 
-    <!-- Search Bar -->
     <div class="search-section">
       <div class="search-inner">
         <div class="search-wrap">
@@ -68,61 +57,29 @@
       </div>
     </div>
 
-    <!-- Filter Chips -->
-    <div class="filter-bar" style="padding-top:1.25rem;padding-bottom:0.5rem;">
-      <div class="filter-chips" id="filter-chips" role="group" aria-label="Filter by category">
-        <!-- Dynamically injected by recipes.js -->
-      </div>
+    <div class="filter-bar">
+      <div class="filter-chips" id="filter-chips" role="group" aria-label="Filter by category"></div>
     </div>
 
-    <!-- Results Count -->
     <p class="results-info" id="results-count" aria-live="polite"></p>
 
-    <!-- Recipe Grid -->
-    <section class="page-section" aria-label="Recipe Cards" style="padding-top:1rem;">
-      <div class="recipe-grid" id="recipe-grid">
-        <!-- Dynamically injected by recipes.js via fetch from data/recipes.json -->
-      </div>
+    <section class="page-section compact-top" aria-label="Recipe Cards">
+      <div class="recipe-grid" id="recipe-grid"></div>
     </section>
   </main>
 
-  <!-- Modal Dialog -->
   <dialog id="recipe-modal" aria-label="Recipe Details"></dialog>
 
   <footer>
     <div class="footer-inner">
-      <div class="footer-brand-section">
-        <a href="index.html" class="brand">
-          <span class="brand-icon">🍲</span>
-          <div>
-            <div class="brand-name">Naija Culinary Hub</div>
-            <div class="brand-tagline">Authentic West African Cuisine</div>
-          </div>
-        </a>
-        <p class="footer-brand-desc">Preserving and celebrating the rich culinary heritage of Nigeria and West Africa.</p>
-        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="footer-video-link">
-          ▶ Watch the Demo Video
-        </a>
-      </div>
-      <div class="footer-links-col">
-        <p class="footer-heading">Explore</p>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="recipes.html">Recipe Directory</a></li>
-          <li><a href="community.html">Community &amp; Submit</a></li>
-          <li><a href="attributions.html">Attributions</a></li>
-        </ul>
-      </div>
-      <div class="footer-links-col">
-        <p class="footer-heading">Project</p>
-        <ul>
-          <li><a href="siteplan.html">Site Plan</a></li>
-          <li><a href="../index.html">Course Home</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-inner footer-bottom">
-      <p>&copy; <span id="currentyear"></span> Naija Culinary Hub &bull; Emmanuel Okorie &bull; WDD 231</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="attributions.html">Attributions</a></li>
+        <li><a href="siteplan.html">Site Plan</a></li>
+      </ul>
+      <p>&copy; <span id="currentyear"></span> Naija Culinary Hub, Emmanuel Okorie, WDD 231</p>
       <p id="lastModified"></p>
     </div>
   </footer>

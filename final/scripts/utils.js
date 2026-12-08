@@ -1,12 +1,3 @@
-/* ==========================================================================
-   Shared utilities for Naija Culinary Hub
-   ========================================================================== */
-
-/**
- * Show a brief toast notification
- * @param {string} message
- * @param {number} duration ms
- */
 export function showToast(message, duration = 2800) {
   let toast = document.getElementById('toast');
   if (!toast) {
@@ -21,10 +12,6 @@ export function showToast(message, duration = 2800) {
   setTimeout(() => toast.classList.remove('show'), duration);
 }
 
-/**
- * Get saved favorites from localStorage
- * @returns {number[]} array of recipe IDs
- */
 export function getFavorites() {
   try {
     return JSON.parse(localStorage.getItem('nch-favorites') || '[]');
@@ -33,11 +20,6 @@ export function getFavorites() {
   }
 }
 
-/**
- * Toggle a recipe ID in favorites localStorage
- * @param {number} id
- * @returns {boolean} true if now saved, false if removed
- */
 export function toggleFavorite(id) {
   const favs = getFavorites();
   const idx = favs.indexOf(id);
@@ -45,26 +27,12 @@ export function toggleFavorite(id) {
     favs.push(id);
     localStorage.setItem('nch-favorites', JSON.stringify(favs));
     return true;
-  } else {
-    favs.splice(idx, 1);
-    localStorage.setItem('nch-favorites', JSON.stringify(favs));
-    return false;
   }
+  favs.splice(idx, 1);
+  localStorage.setItem('nch-favorites', JSON.stringify(favs));
+  return false;
 }
 
-/**
- * Save last-visited page timestamp
- * @param {string} key
- */
-export function trackVisit(key) {
-  localStorage.setItem(key, Date.now().toString());
-}
-
-/**
- * Get stored preference
- * @param {string} key
- * @param {*} fallback
- */
 export function getPreference(key, fallback = null) {
   try {
     const val = localStorage.getItem(key);
@@ -74,23 +42,14 @@ export function getPreference(key, fallback = null) {
   }
 }
 
-/**
- * Set preference in localStorage
- */
 export function setPreference(key, value) {
   localStorage.setItem(key, JSON.stringify(value));
 }
 
-/**
- * Build a recipe card HTML string
- * @param {Object} recipe
- * @param {boolean} isFav
- * @returns {string}
- */
 export function buildRecipeCardHTML(recipe, isFav = false) {
   const favClass = isFav ? 'saved' : '';
   const favTitle = isFav ? 'Remove from favorites' : 'Save to favorites';
-  const favEmoji = isFav ? '❤️' : '🤍';
+  const favSymbol = isFav ? '♥' : '♡';
   return `
     <article class="recipe-card" data-id="${recipe.id}">
       <div class="recipe-card-img">
@@ -102,16 +61,19 @@ export function buildRecipeCardHTML(recipe, isFav = false) {
         >
         <span class="recipe-category-badge">${recipe.category}</span>
         <button class="fav-btn ${favClass}" data-id="${recipe.id}" title="${favTitle}" aria-label="${favTitle}">
-          ${favEmoji}
+          ${favSymbol}
         </button>
       </div>
       <div class="recipe-card-body">
         <h3>${recipe.name}</h3>
         <div class="recipe-meta">
-          <span>⏱ ${recipe.totalTime} min</span>
-          <span>👤 ${recipe.servings} servings</span>
-          <span>📊 ${recipe.difficulty}</span>
-          <span>🌍 ${recipe.region}</span>
+          <span>${recipe.totalTime} min</span>
+          <span>&bull;</span>
+          <span>Serves ${recipe.servings}</span>
+          <span>&bull;</span>
+          <span>${recipe.difficulty}</span>
+          <span>&bull;</span>
+          <span>${recipe.region}</span>
         </div>
         <p class="recipe-desc">${recipe.description}</p>
         <div class="recipe-card-footer">
@@ -122,11 +84,6 @@ export function buildRecipeCardHTML(recipe, isFav = false) {
   `;
 }
 
-/**
- * Build modal HTML for a recipe
- * @param {Object} recipe
- * @returns {string}
- */
 export function buildModalHTML(recipe) {
   const ingredientsHTML = recipe.ingredients
     .map(ing => `<li>${ing}</li>`)
@@ -187,22 +144,6 @@ export function buildModalHTML(recipe) {
   `;
 }
 
-/**
- * Update nav wayfinding: mark current page link as active
- */
-export function markActiveNav() {
-  const path = window.location.pathname;
-  document.querySelectorAll('nav a').forEach(link => {
-    link.classList.remove('active');
-    if (link.getAttribute('href') && path.includes(link.getAttribute('href').replace('./', ''))) {
-      link.classList.add('active');
-    }
-  });
-}
-
-/**
- * Set footer dynamic dates
- */
 export function setFooterDates() {
   const yearEl = document.getElementById('currentyear');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -210,18 +151,17 @@ export function setFooterDates() {
   if (modEl) modEl.textContent = `Last Modified: ${document.lastModified}`;
 }
 
-/**
- * Init hamburger menu toggle
- */
 export function initNav() {
   const btn = document.getElementById('menu-button');
   const nav = document.getElementById('nav-menu');
   if (!btn || !nav) return;
+
   btn.addEventListener('click', () => {
     const isOpen = nav.classList.toggle('open');
     btn.setAttribute('aria-expanded', String(isOpen));
     btn.textContent = isOpen ? '✕' : '☰';
   });
+
   nav.querySelectorAll('a').forEach(a => {
     a.addEventListener('click', () => {
       nav.classList.remove('open');

@@ -1,4 +1,3 @@
-// Responsive navigation menu toggle for Chamber of Commerce
 const menuButton = document.querySelector('#menu-button');
 const navElement = document.querySelector('#nav-menu');
 
@@ -11,7 +10,6 @@ if (menuButton && navElement) {
     menuButton.textContent = isExpanded ? '✕' : '☰';
   });
 
-  // Close nav when an internal link is clicked
   navElement.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       if (menuButton.classList.contains('open')) {

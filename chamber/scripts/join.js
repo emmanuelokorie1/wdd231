@@ -1,13 +1,9 @@
-// Join Page JavaScript: Form Timestamp & Modal Dialog Controls
-
-// 1. Populate hidden timestamp with current date/time on page load
 const timestampInput = document.querySelector('#timestamp');
 if (timestampInput) {
   const now = new Date();
   timestampInput.value = now.toISOString();
 }
 
-// 2. Modal Dialog Handling for the 4 Membership Levels
 const modalButtons = document.querySelectorAll('.btn-modal');
 const closeButtons = document.querySelectorAll('.btn-close-modal');
 
@@ -30,7 +26,6 @@ closeButtons.forEach(button => {
   });
 });
 
-// Close dialog when user clicks on backdrop (outside the dialog content)
 const allDialogs = document.querySelectorAll('dialog');
 allDialogs.forEach(dialog => {
   dialog.addEventListener('click', event => {

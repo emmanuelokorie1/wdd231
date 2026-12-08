@@ -1,8 +1,5 @@
 import { places } from '../data/places.mjs';
 
-/* =========================================================
-   localStorage Visit Message
-   ========================================================= */
 function handleVisitMessage() {
   const banner = document.getElementById('visit-message');
   if (!banner) return;
@@ -32,9 +29,6 @@ function handleVisitMessage() {
   banner.removeAttribute('hidden');
 }
 
-/* =========================================================
-   Build the 8 Place Cards from imported JSON module
-   ========================================================= */
 function buildPlaceCards() {
   const grid = document.getElementById('discover-grid');
   if (!grid) return;
@@ -64,9 +58,6 @@ function buildPlaceCards() {
   });
 }
 
-/* =========================================================
-   Learn More button handler (simple toggle expand)
-   ========================================================= */
 function initLearnMoreButtons() {
   document.addEventListener('click', (e) => {
     if (e.target.classList.contains('learn-more-btn')) {
@@ -79,9 +70,6 @@ function initLearnMoreButtons() {
   });
 }
 
-/* =========================================================
-   Init
-   ========================================================= */
 handleVisitMessage();
 buildPlaceCards();
 initLearnMoreButtons();

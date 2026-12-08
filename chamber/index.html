@@ -7,27 +7,22 @@
   <meta name="description" content="Welcome to the Lagos Chamber of Commerce. Discover local business events, member spotlights, weather forecasts, and networking opportunities in Lagos.">
   <meta name="author" content="Emmanuel Okorie">
 
-  <!-- Favicon -->
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
-  <!-- Open Graph Meta Tags for Facebook & Social Media -->
   <meta property="og:title" content="Lagos Chamber of Commerce - Home &amp; Community">
   <meta property="og:description" content="Discover verified member spotlights, current economic events, local weather, and partnership opportunities across Lagos.">
   <meta property="og:image" content="https://emmanuelokorie1.github.io/wdd231/chamber/images/chamber-og.webp">
   <meta property="og:url" content="https://emmanuelokorie1.github.io/wdd231/chamber/index.html">
 
-  <!-- Google Fonts Preconnect and Stylesheet -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <!-- External Stylesheets -->
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/larger.css">
 
-  <!-- External Deferred JavaScript -->
   <script src="scripts/navigation.js" defer></script>
   <script src="scripts/date.js" defer></script>
   <script src="scripts/home.js" defer></script>
@@ -57,7 +52,6 @@
   <main>
     <h1 class="visually-hidden">Lagos Chamber of Commerce</h1>
 
-    <!-- Scalable Hero Banner with CTA Link positioned over image -->
     <section class="hero-container" aria-label="Chamber Welcome and Call to Action">
       <img src="images/hero-lagos.webp" alt="Lagos Lekki-Ikoyi Link Bridge at twilight" class="hero-img" width="1200" height="520">
       <div class="hero-cta">
@@ -68,9 +62,7 @@
       </div>
     </section>
 
-    <!-- Content Columns: Events & Weather -->
     <div class="home-columns">
-      <!-- Current Events Section -->
       <section class="events-card" aria-labelledby="events-heading">
         <div class="section-header-row">
           <div>
@@ -87,7 +79,7 @@
             </div>
             <div class="event-details">
               <h3>Annual Lagos Economic Summit 2026</h3>
-              <p class="event-meta">Eko Convention Centre &bull; 9:00 AM &ndash; 4:00 PM</p>
+              <p class="event-meta">Eko Convention Centre &bull; 9:00 AM to 4:00 PM</p>
               <p class="event-snippet">Keynote discussions on regional supply chains, port logistics, digital commerce regulations, and sustainable city infrastructure.</p>
             </div>
           </article>
@@ -99,7 +91,7 @@
             </div>
             <div class="event-details">
               <h3>Tech Founders &amp; Angel Investors Mixer</h3>
-              <p class="event-meta">Victoria Island Co-Work Hub &bull; 5:30 PM &ndash; 8:00 PM</p>
+              <p class="event-meta">Victoria Island Co-Work Hub &bull; 5:30 PM to 8:00 PM</p>
               <p class="event-snippet">High-impact networking evening connecting emerging fintech and SaaS startups with accredited African venture partners.</p>
             </div>
           </article>
@@ -111,14 +103,13 @@
             </div>
             <div class="event-details">
               <h3>SME Export Readiness &amp; Trade Masterclass</h3>
-              <p class="event-meta">Chamber Auditorium, Ikeja &bull; 10:00 AM &ndash; 2:00 PM</p>
+              <p class="event-meta">Chamber Auditorium, Ikeja &bull; 10:00 AM to 2:00 PM</p>
               <p class="event-snippet">Practical workshop on international compliance standards, currency risk management, and cross-border digital payments.</p>
             </div>
           </article>
         </div>
       </section>
 
-      <!-- Weather Section using OpenWeatherMap API -->
       <section class="weather-card" aria-labelledby="weather-heading">
         <div class="section-header-row">
           <div>
@@ -151,13 +142,11 @@
         <div class="forecast-section">
           <h3>3-Day Temperature Forecast</h3>
           <div id="forecast-container" class="forecast-grid">
-            <!-- Dynamically populated by home.js via OpenWeatherMap API -->
           </div>
         </div>
       </section>
     </div>
 
-    <!-- Member Spotlights Section (2-3 Gold or Silver Members randomly loaded) -->
     <section class="spotlights-section" aria-labelledby="spotlight-heading">
       <div class="spotlights-header">
         <span class="section-tag">PREMIER PARTNERS</span>
@@ -165,7 +154,6 @@
         <p class="spotlights-subtext">Discover vetted corporate innovators, financial pioneers, and commercial partners actively driving economic expansion in Lagos.</p>
       </div>
       <div id="spotlight-container" class="spotlight-grid">
-        <!-- Dynamically populated by home.js from data/members.json -->
       </div>
     </section>
   </main>

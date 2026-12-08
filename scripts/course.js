@@ -1,4 +1,3 @@
-// Web and Computer Programming Certificate Courses
 const courses = [
   {
     subject: 'CSE',
@@ -92,7 +91,6 @@ function displayCourses(courseList) {
     courseContainer.appendChild(card);
   });
 
-  // Calculate total credits for currently displayed courses using reduce()
   const totalCredits = courseList.reduce((accumulator, currentCourse) => accumulator + currentCourse.credits, 0);
 
   if (creditTotalDisplay) {
@@ -100,7 +98,6 @@ function displayCourses(courseList) {
   }
 }
 
-// Filter button events
 filterButtons.forEach(button => {
   button.addEventListener('click', () => {
     filterButtons.forEach(btn => btn.classList.remove('active'));
@@ -116,5 +113,4 @@ filterButtons.forEach(button => {
   });
 });
 
-// Initial display on load
 displayCourses(courses);

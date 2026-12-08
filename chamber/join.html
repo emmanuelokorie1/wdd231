@@ -7,27 +7,22 @@
   <meta name="description" content="Apply to join the Lagos Chamber of Commerce. Explore member benefits, non-profit, bronze, silver, and gold tiers, and submit your membership application.">
   <meta name="author" content="Emmanuel Okorie">
 
-  <!-- Favicon -->
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
-  <!-- Open Graph Meta Tags for Facebook & Social Media -->
   <meta property="og:title" content="Join Lagos Chamber of Commerce - Membership Application">
   <meta property="og:description" content="Apply for Lagos Chamber of Commerce membership. Explore tiers, executive networking benefits, and commercial opportunities across Nigeria.">
   <meta property="og:image" content="https://emmanuelokorie1.github.io/wdd231/chamber/images/chamber-og.webp">
   <meta property="og:url" content="https://emmanuelokorie1.github.io/wdd231/chamber/join.html">
 
-  <!-- Google Fonts Preconnect and Stylesheet -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <!-- External Stylesheets -->
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/larger.css">
 
-  <!-- External Deferred JavaScript -->
   <script src="scripts/navigation.js" defer></script>
   <script src="scripts/date.js" defer></script>
   <script src="scripts/join.js" defer></script>
@@ -60,49 +55,40 @@
       <p class="page-description">Become an official member of the Lagos Chamber of Commerce. Select a membership tier and complete the form below to begin accelerating your business.</p>
     </div>
 
-    <!-- 2-Column Responsive Layout: Form on Left, Membership Cards on Right -->
     <div class="join-layout">
-      <!-- Membership Application Form -->
       <section class="form-section" aria-labelledby="form-heading">
         <h2 id="form-heading" class="visually-hidden">Application Form</h2>
         <form method="get" action="thankyou.html" class="membership-form">
-          <!-- Applicant First Name -->
           <label for="firstName" class="form-label">
             <span class="label-text">Applicant First Name *</span>
             <input type="text" id="firstName" name="firstName" autocomplete="given-name" required title="Enter your first name">
           </label>
 
-          <!-- Applicant Last Name -->
           <label for="lastName" class="form-label">
             <span class="label-text">Applicant Last Name *</span>
             <input type="text" id="lastName" name="lastName" autocomplete="family-name" required title="Enter your last name">
           </label>
 
-          <!-- Organization Title -->
           <label for="orgTitle" class="form-label">
             <span class="label-text">Organizational Title (e.g. Managing Director)</span>
             <input type="text" id="orgTitle" name="orgTitle" autocomplete="organization-title" title="Title must contain at least 7 characters (letters, hyphens, and spaces only)" pattern="^[A-Za-z\s\-]{7,}$">
           </label>
 
-          <!-- Email Address -->
           <label for="email" class="form-label">
             <span class="label-text">Email Address *</span>
             <input type="email" id="email" name="email" autocomplete="email" required title="Enter a valid email address" placeholder="e.g. name@example.com">
           </label>
 
-          <!-- Mobile Phone -->
           <label for="phone" class="form-label">
             <span class="label-text">Mobile Phone Number *</span>
             <input type="tel" id="phone" name="phone" autocomplete="tel" required title="Enter your mobile phone number">
           </label>
 
-          <!-- Organization Name -->
           <label for="organization" class="form-label">
             <span class="label-text">Business / Organization Name *</span>
             <input type="text" id="organization" name="organization" autocomplete="organization" required title="Enter your organization or business name">
           </label>
 
-          <!-- Membership Level Selection -->
           <fieldset class="membership-fieldset">
             <legend>Membership Level Selection *</legend>
             <label for="membership-np" class="radio-label">
@@ -123,25 +109,20 @@
             </label>
           </fieldset>
 
-          <!-- Organization Description -->
           <label for="description" class="form-label">
             <span class="label-text">Business / Organization Description</span>
             <textarea id="description" name="description" title="Enter a brief description of your organization" rows="4"></textarea>
           </label>
 
-          <!-- Hidden Timestamp populated via JavaScript -->
           <input type="hidden" id="timestamp" name="timestamp">
 
-          <!-- Submit Button -->
           <input type="submit" value="Submit Application" class="btn-submit">
         </form>
       </section>
 
-      <!-- 4 Membership Level Cards with Animated Initial Display -->
       <aside class="levels-aside" aria-labelledby="levels-heading">
         <h2 id="levels-heading">Membership Levels &amp; Benefits</h2>
         <div class="membership-cards">
-          <!-- Non-Profit Card -->
           <div class="level-card np-card">
             <div class="level-card-header">
               <h3>NP Membership</h3>
@@ -151,7 +132,6 @@
             <button type="button" class="btn-modal" data-dialog="modal-np">View Benefits &rarr;</button>
           </div>
 
-          <!-- Bronze Card -->
           <div class="level-card bronze-card">
             <div class="level-card-header">
               <h3>Bronze Membership</h3>
@@ -161,7 +141,6 @@
             <button type="button" class="btn-modal" data-dialog="modal-bronze">View Benefits &rarr;</button>
           </div>
 
-          <!-- Silver Card -->
           <div class="level-card silver-card">
             <div class="level-card-header">
               <h3>Silver Membership</h3>
@@ -171,7 +150,6 @@
             <button type="button" class="btn-modal" data-dialog="modal-silver">View Benefits &rarr;</button>
           </div>
 
-          <!-- Gold Card -->
           <div class="level-card gold-card">
             <div class="level-card-header">
               <h3>Gold Membership</h3>
@@ -184,7 +162,6 @@
       </aside>
     </div>
 
-    <!-- 4 HTML Modal Dialogs -->
     <dialog id="modal-np" class="level-modal">
       <div class="modal-content">
         <button type="button" class="btn-close-modal" aria-label="Close dialog">&times;</button>

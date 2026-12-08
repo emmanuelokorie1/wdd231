@@ -1,4 +1,3 @@
-// Responsive navigation toggle
 const menuButton = document.querySelector('#menu-button');
 const navElement = document.querySelector('#nav-menu');
 
@@ -11,7 +10,6 @@ if (menuButton && navElement) {
     menuButton.textContent = isExpanded ? '✕' : '☰';
   });
 
-  // Close when a link inside nav is clicked
   navElement.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       if (menuButton.classList.contains('open')) {

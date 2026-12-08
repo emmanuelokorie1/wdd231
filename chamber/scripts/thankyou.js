@@ -1,5 +1,3 @@
-// Thank You Page JavaScript: Read and display submitted application details using URLSearchParams
-
 const submissionContainer = document.querySelector('#submission-details');
 
 if (submissionContainer) {
@@ -15,13 +13,11 @@ if (submissionContainer) {
   const description = urlParams.get('description') || 'No description provided.';
   const timestampRaw = urlParams.get('timestamp') || '';
 
-  // Format membership level label
   let membershipDisplay = 'Non-Profit (NP) Membership';
   if (membership === 'bronze') membershipDisplay = 'Bronze Membership';
   if (membership === 'silver') membershipDisplay = 'Silver Membership';
   if (membership === 'gold') membershipDisplay = 'Gold Membership';
 
-  // Format submission timestamp
   let formattedDate = 'Recent submission';
   if (timestampRaw) {
     const dateObj = new Date(timestampRaw);

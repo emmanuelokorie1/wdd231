@@ -3,40 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Discover Lagos &mdash; Lagos Chamber of Commerce</title>
+  <title>Discover Lagos | Lagos Chamber of Commerce</title>
   <meta name="description" content="Discover the best places, landmarks, markets, and attractions Lagos has to offer. Explore the vibrant city that is home to the Lagos Chamber of Commerce.">
   <meta name="author" content="Emmanuel Okorie">
 
-  <!-- Favicon -->
   <link rel="icon" href="images/favicon.ico" sizes="any">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 
-  <!-- Open Graph Meta -->
-  <meta property="og:title" content="Discover Lagos &mdash; Lagos Chamber of Commerce">
+  <meta property="og:title" content="Discover Lagos | Lagos Chamber of Commerce">
   <meta property="og:description" content="Explore iconic bridges, vibrant markets, art centres, and world-class business destinations across Lagos, Nigeria.">
   <meta property="og:image" content="https://emmanuelokorie1.github.io/wdd231/chamber/images/chamber-og.webp">
   <meta property="og:url" content="https://emmanuelokorie1.github.io/wdd231/chamber/discover.html">
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <!-- Stylesheets -->
   <link rel="stylesheet" href="styles/normalize.css">
   <link rel="stylesheet" href="styles/small.css">
   <link rel="stylesheet" href="styles/larger.css">
   <link rel="stylesheet" href="styles/discover.css">
 
-  <!-- Scripts -->
   <script src="scripts/navigation.js" defer></script>
   <script src="scripts/date.js" defer></script>
   <script type="module" src="scripts/discover.js"></script>
 </head>
 <body>
-  <!-- ============================================================
-       HEADER & NAVIGATION (consistent across all pages)
-       ============================================================ -->
   <header>
     <div class="header-container">
       <a href="index.html" class="brand" aria-label="Lagos Chamber of Commerce Home">
@@ -58,35 +50,21 @@
     </div>
   </header>
 
-  <!-- ============================================================
-       MAIN CONTENT
-       ============================================================ -->
   <main>
-    <!-- Page Title -->
     <div class="discover-header">
       <h1>Discover Lagos</h1>
       <p>Explore the iconic landmarks, vibrant markets, cultural institutions, and world-class destinations that make Lagos the commercial and cultural heartbeat of West Africa.</p>
     </div>
 
-    <!-- Visit Message Banner (populated by discover.js via localStorage) -->
     <div id="visit-banner" role="status" aria-live="polite">
       <span id="visit-message" hidden></span>
     </div>
 
-    <!-- ============================================================
-         Discover Cards Grid (populated by discover.js module)
-         Uses CSS grid-template-areas for 3 responsive layouts
-         ============================================================ -->
     <section aria-label="Lagos Points of Interest">
-      <div id="discover-grid">
-        <!-- Cards dynamically injected by discover.js -->
-      </div>
+      <div id="discover-grid"></div>
     </section>
   </main>
 
-  <!-- ============================================================
-       FOOTER (consistent across all pages)
-       ============================================================ -->
   <footer>
     <div class="footer-container">
       <div class="footer-info">

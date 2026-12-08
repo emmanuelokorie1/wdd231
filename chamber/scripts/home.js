@@ -1,18 +1,11 @@
-// Home Page JavaScript: Weather API Integration & Member Spotlights
-
-// ============================================================================
-// 1. Weather Data via OpenWeatherMap API
-// ============================================================================
-
 const apiKey = '34480b98aa332da53123a0ac63a4ea9d';
-// Coordinates for Lagos, Nigeria
+
 const lat = 6.5244;
 const lon = 3.3792;
 
 const currentWeatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&appid=${apiKey}`;
 const forecastUrl = `https://api.openweathermap.org/data/2.5/forecast?lat=${lat}&lon=${lon}&units=metric&appid=${apiKey}`;
 
-// Elements
 const currentTempEl = document.querySelector('#current-temp');
 const weatherDescEl = document.querySelector('#weather-desc');
 const weatherIconEl = document.querySelector('#weather-icon');
@@ -50,7 +43,7 @@ function displayCurrentWeather(data) {
   const iconUrl = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
 
   currentTempEl.textContent = `${temp}°C`;
-  // Capitalize description words
+
   weatherDescEl.textContent = desc.replace(/\b\w/g, char => char.toUpperCase());
   weatherIconEl.setAttribute('src', iconUrl);
   weatherIconEl.setAttribute('alt', desc);
@@ -124,10 +117,6 @@ function displayFallbackWeather() {
   }
 }
 
-// ============================================================================
-// 2. Member Spotlight Ads via data/members.json
-// ============================================================================
-
 const spotlightContainer = document.querySelector('#spotlight-container');
 
 async function getSpotlights() {
@@ -150,13 +139,10 @@ function displaySpotlights(members) {
   if (!spotlightContainer) return;
   spotlightContainer.innerHTML = '';
 
-  // Filter only Gold (3) and Silver (2) members
   const qualifiedMembers = members.filter(m => m.membership === 3 || m.membership === 2);
 
-  // Shuffle randomly
   const shuffled = [...qualifiedMembers].sort(() => 0.5 - Math.random());
 
-  // Select 3 random spotlight members (or 2-3 per requirements)
   const selected = shuffled.slice(0, 3);
 
   selected.forEach(member => {
@@ -198,6 +184,5 @@ function displaySpotlights(members) {
   });
 }
 
-// Initial calls
 getWeatherData();
 getSpotlights();

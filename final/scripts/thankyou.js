@@ -1,7 +1,3 @@
-/**
- * thankyou.js — ES Module for form confirmation page
- * Reads URLSearchParams and displays submitted recipe data
- */
 import { setFooterDates, initNav } from './utils.js';
 
 function displaySubmission() {
@@ -10,16 +6,16 @@ function displaySubmission() {
   if (!container) return;
 
   const fields = [
-    { label: "Contributor Name",        key: "contributor-name" },
-    { label: "Email Address",           key: "contributor-email" },
-    { label: "Recipe Name",             key: "recipe-name" },
-    { label: "Category",                key: "recipe-category" },
-    { label: "Region / Ethnic Origin",  key: "recipe-region" },
-    { label: "Preparation Time",        key: "prep-time" },
-    { label: "Difficulty Level",        key: "difficulty" },
-    { label: "Servings",                key: "servings" },
-    { label: "Ingredients",             key: "recipe-ingredients" },
-    { label: "Description / Method",    key: "recipe-description" },
+    { label: 'Contributor Name', key: 'contributor-name' },
+    { label: 'Email Address', key: 'contributor-email' },
+    { label: 'Recipe Name', key: 'recipe-name' },
+    { label: 'Category', key: 'recipe-category' },
+    { label: 'Region / Ethnic Origin', key: 'recipe-region' },
+    { label: 'Preparation Time', key: 'prep-time' },
+    { label: 'Difficulty Level', key: 'difficulty' },
+    { label: 'Servings', key: 'servings' },
+    { label: 'Ingredients', key: 'recipe-ingredients' },
+    { label: 'Description / Method', key: 'recipe-description' }
   ];
 
   const rows = fields
@@ -34,7 +30,6 @@ function displaySubmission() {
   if (!rows) {
     container.innerHTML = `
       <div class="empty-state">
-        <div class="empty-icon">🤔</div>
         <p>No submission data found. <a href="community.html">Submit a recipe</a>.</p>
       </div>`;
     return;
